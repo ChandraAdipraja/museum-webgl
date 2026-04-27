@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Museum Engine</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="crosshair">•</div>
+    <div id="instructions">WASD Move | Mouse Look | Click Screen to Start</div>
+    <div id="interactionPrompt">(E) Interaksi</div>
+
+    <div id="artifactPanel">
+      <h2 id="artifactTitle"></h2>
+      <p id="artifactDescription"></p>
+      <button id="closePanel">Close (Q)</button>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
